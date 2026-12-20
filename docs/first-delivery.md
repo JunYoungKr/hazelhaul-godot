@@ -4,6 +4,8 @@ In a village builder, a fox can carry two logs while the warehouse still has zer
 
 The fix is to track cargo and spendable inventory separately. Here is a one-trip example using [First Haul, the free sample of my Hazelhaul pack](https://junyoungkr.itch.io/hazelhaul-woodland-workers#demo). You can finish this tutorial with the free download.
 
+[Watch the three delivery stages and run the browser demo](https://junyoungkr.github.io/hazelhaul-godot/#guide).
+
 ## Try it in a blank Godot 4 project
 
 1. Extract First Haul. To see the finished forest scene first, import `First-Haul/Godot/project.godot` in Godot and press F5.

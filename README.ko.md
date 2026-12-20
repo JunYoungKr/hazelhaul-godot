@@ -2,7 +2,7 @@
 
 # Godot 4 일꾼과 자원 채집 예제
 
-[English](README.md) · [무료 데모](https://junyoungkr.itch.io/hazelhaul-woodland-workers#demo) · [첫 운반 코드](examples/first_delivery.gd) · [신호와 작업 연결](docs/integration.md)
+[English](README.md) · [한국어 가이드](https://junyoungkr.github.io/hazelhaul-godot/ko/) · [웹 데모 실행](https://junyoungkr.github.io/hazelhaul-godot/play/) · [무료 파일 받기](https://junyoungkr.itch.io/hazelhaul-woodland-workers#demo) · [첫 운반 코드](examples/first_delivery.gd) · [신호와 작업 연결](docs/integration.md)
 
 **Hazelhaul · Woodland Workers**는 탑다운 마을 건설 게임에 쓸 수 있는 픽셀 아트와 Godot 4용 채집 시스템입니다. 여우 로완이 나무를 베어 짐을 들면 운반량이 늘고, 창고에 짐을 내려놓는 순간에 재고가 늘어납니다.
 
@@ -31,7 +31,7 @@ Delivered 2 wood | Stored 2
 | 이동 | 직선 이동 | 고정 장애물 우회 옵션 |
 | 추가 도구 | 무음 예제 | 효과음 9개, 의상 색상 도구, 소품 40개 |
 
-두 버전의 [다운로드와 상품 정보](https://junyoungkr.itch.io/hazelhaul-woodland-workers)는 itch.io에서 확인하세요. 이 저장소에는 연동 문서와 예제 스크립트가 있습니다. 스크립트를 실행하려면 다운로드에 포함된 애드온이 필요합니다.
+두 버전의 [다운로드와 상품 정보](https://junyoungkr.itch.io/hazelhaul-woodland-workers)는 itch.io에서 확인하세요. 이 저장소에는 무료 웹 실행판, 연동 문서와 [기술 정보](https://junyoungkr.github.io/hazelhaul-godot/reference.json), 예제 스크립트가 있습니다. 스크립트를 실행하려면 다운로드에 포함된 애드온이 필요합니다.
 
 ## 지원 범위와 이용 조건
 

@@ -1,0 +1,135 @@
+{
+  "name": "Hazelhaul · Woodland Workers",
+  "version": "1.0.0",
+  "author": "JunYoungKr",
+  "documentation": "https://junyoungkr.github.io/hazelhaul-godot/",
+  "documentation_ko": "https://junyoungkr.github.io/hazelhaul-godot/ko/",
+  "repository": "https://github.com/JunYoungKr/hazelhaul-godot",
+  "integration_notes": "https://github.com/JunYoungKr/hazelhaul-godot/blob/main/docs/integration.md",
+  "first_delivery": {
+    "scenes": [
+      "fox.tscn",
+      "wood.tscn",
+      "depot.tscn"
+    ],
+    "order": "worker.assign(tree, false)",
+    "cargo_signal": "worker.collected(kind, units)",
+    "stock_signal": "depot.delivered(kind, amount, new_total)",
+    "note": "The depot already includes the delivery in new_total. Do not add it twice."
+  },
+  "project": "https://junyoungkr.itch.io/hazelhaul-woodland-workers",
+  "sample_download": "https://junyoungkr.itch.io/hazelhaul-woodland-workers#demo",
+  "browser_sample": "https://junyoungkr.github.io/hazelhaul-godot/play/",
+  "sample_guide": "https://github.com/JunYoungKr/hazelhaul-godot/blob/main/docs/first-delivery.md",
+  "example_script": "https://github.com/JunYoungKr/hazelhaul-godot/blob/main/examples/first_delivery.gd",
+  "license_text": "https://github.com/JunYoungKr/hazelhaul-godot/blob/main/PACK-LICENSE.txt",
+  "project_requirements": {
+    "engine": "Godot 4",
+    "language": "GDScript",
+    "renderer": "Compatibility",
+    "tested_on_macOS": [
+      "4.4.1",
+      "4.5.2",
+      "4.6.3",
+      "4.7.2",
+      "4.8"
+    ],
+    "add_on_path": "res://addons/hazelhaul",
+    "plugin_activation_required": false
+  },
+  "free_sample": {
+    "name": "First Haul",
+    "workers": [
+      "Rowan"
+    ],
+    "resources": [
+      "wood"
+    ],
+    "actions_per_worker": 5,
+    "directions": 8,
+    "audio": false,
+    "navigation": "straight paths"
+  },
+  "full_pack": {
+    "name": "Woodland Workers",
+    "workers": [
+      "Rowan",
+      "Pip"
+    ],
+    "resources": [
+      "wood",
+      "stone",
+      "berries"
+    ],
+    "actions_per_worker": 11,
+    "directions": 8,
+    "actions": [
+      "idle",
+      "walk",
+      "chop",
+      "mine",
+      "forage",
+      "carry_wood",
+      "carry_stone",
+      "carry_berries",
+      "unload",
+      "hammer",
+      "wave"
+    ],
+    "navigation": "optional routes around static obstacles",
+    "buildings": [
+      "lodge",
+      "watermill"
+    ],
+    "audio_effects": 9,
+    "png_sheets": 22,
+    "aseprite_timelines": 2
+  },
+  "limitations": [
+    "single-player only",
+    "no save system",
+    "no moving obstacle avoidance",
+    "no terrain autotiles"
+  ],
+  "usage_summary": "Use and modify either edition in your own commercial or non-commercial games. Keep reusable source and assets private. No standalone redistribution. Consult the included license.",
+  "art": {
+    "png_sheet_px": [
+      512,
+      512
+    ],
+    "cell_px": [
+      64,
+      64
+    ],
+    "pivot_px": [
+      32,
+      44
+    ],
+    "row_order": [
+      "S",
+      "SW",
+      "W",
+      "NW",
+      "N",
+      "NE",
+      "E",
+      "SE"
+    ],
+    "frames_per_direction": 8
+  },
+  "example_check": {
+    "godot": [
+      "4.4.1",
+      "4.8"
+    ],
+    "editions": [
+      "First Haul",
+      "Woodland Workers"
+    ],
+    "output": [
+      "Carrying 2 wood | Stored 0",
+      "Delivered 2 wood | Stored 2"
+    ]
+  },
+  "ai_disclosure": "AI-assisted drawing and sound-synthesis code produced the art, animation, interface and sound effects. AI also assisted with the Godot code, browser tool, tests and written documentation. No existing game’s graphics or character packs were used."
+}

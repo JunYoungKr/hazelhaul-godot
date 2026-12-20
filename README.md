@@ -2,9 +2,9 @@
 
 # Godot 4 resource gathering and hauling
 
-[한국어](README.ko.md) · [Free woodcutting sample](https://junyoungkr.itch.io/hazelhaul-woodland-workers#demo) · [First delivery tutorial](docs/first-delivery.md) · [Worker and depot guide](docs/integration.md)
+[한국어](README.ko.md) · [Interactive guide](https://junyoungkr.github.io/hazelhaul-godot/) · [Play in browser](https://junyoungkr.github.io/hazelhaul-godot/play/) · [Download free sample](https://junyoungkr.itch.io/hazelhaul-woodland-workers#demo) · [First delivery tutorial](docs/first-delivery.md) · [Worker and depot guide](docs/integration.md)
 
-**Hazelhaul · Woodland Workers** is a 2D pixel art pack with editable Godot 4 scenes and GDScript for village builders, colony sims and resource management games. An order sends a worker to a resource site, picks up a load and delivers it to a depot. The warehouse counts the load on the unloading frame.
+**Hazelhaul · Woodland Workers** is a 2D pixel art pack with editable Godot 4 scenes and GDScript for village builders, colony sims and resource management games. A worker follows an order to a resource site, picks up a load and delivers it to a depot. The warehouse counts the load on the unloading frame.
 
 ![Godot gameplay in the full example. Rowan and Pip gather materials by a lodge and watermill.](docs/media/woodland-workers.gif)
 
@@ -37,7 +37,7 @@ Delivered 2 wood | Stored 2
 | Extras | Silent example | 9 sound effects, offline palette editor, 40 props |
 | Use in your own commercial game | Yes, subject to the pack license | Yes, subject to the pack license |
 
-[See both downloads on itch.io](https://junyoungkr.itch.io/hazelhaul-woodland-workers). This repository contains integration notes and a small example script. Install the matching add-on from the download before running the script.
+[See both downloads on itch.io](https://junyoungkr.itch.io/hazelhaul-woodland-workers). This repository contains the playable First Haul web build, documentation, a [technical reference](https://junyoungkr.github.io/hazelhaul-godot/reference.json) and a small example script. Install the matching add-on from the download before running the script.
 
 ## Compatibility
 
