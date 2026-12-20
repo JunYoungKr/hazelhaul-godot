@@ -1,0 +1,54 @@
+Hazelhaul asset license • version 1.0
+
+This permission covers the Hazelhaul files in the edition you obtained from
+the publisher, to the extent the publisher controls those rights. It applies
+to both the paid edition and the free First Haul download.
+
+Who may use the files
+
+The individual or organization that obtained the pack may use it in any
+number of its own free or commercial projects, worldwide, without royalties.
+This is a non-exclusive license. No credit is required for the pack. An
+optional credit is “Hazelhaul · Woodland Workers”.
+
+What you can do
+
+Use and modify the artwork, metadata, sound and scripts. Use the included
+tools to make variants. Incorporate the files into games, interactive works,
+rendered videos and promotional material. Sell or distribute the finished
+works, including desktop, mobile and web builds. Giving players a normal
+playable build is permitted, including the data needed to run it.
+
+Share working files privately with collaborators and contractors only for
+your projects. They must keep the files private and may not take the library
+to an unrelated project. A client who receives reusable source assets for
+its own independent use needs its own copy of the pack.
+
+What you cannot do
+
+Do not resell, sublicense, share or publish the pack, source files, tools
+or extracted assets as standalone material. This includes modified versions,
+palette swaps, asset libraries, starter kits and templates whose buyers can
+reuse the assets. Do not put reusable pack files in a public repository.
+For open-source projects, keep the pack files in a separate private folder
+and distribute the playable build or provide placeholders in the repository.
+
+This license does not transfer ownership or grant exclusive rights. It does
+not cover the Godot engine, an image editor or third-party components, which
+have their own license terms. Nothing here limits mandatory consumer rights
+or rights that do not require permission. The pack is provided as supplied,
+with no guarantee of fitness for a particular project where law allows.
+
+한국어 요약
+
+정식판과 무료 체험판 모두, 배포자가 허락할 수 있는 권리 범위에서 제공됩니다.
+취득한 개인 또는 단체가 자신의 상업·비상업 프로젝트에 횟수 제한 없이 사용할 수
+있습니다. 수정과 색상 변경이 가능하며 완성된 게임, 영상, 홍보물을 배포할 수
+있습니다. 추가 로열티와 에셋팩 크레딧 의무는 없습니다.
+
+공동 작업자와 외주 인력은 해당 프로젝트에 필요한 범위에서만 파일을 비공개로
+공유할 수 있습니다. 다른 프로젝트에 독립적으로 사용할 고객이나 작업자는 직접
+취득한 사본이 필요합니다. 원본 또는 수정한 에셋을 소스나 에셋 상품, 템플릿,
+공개 저장소 등으로 재배포할 수 없습니다. 일반적인 게임 실행 빌드는 배포할 수
+있습니다. 엔진과 외부 소프트웨어의 별도 조건은 각각 따릅니다. 상세 범위는 위
+영문 조건을 확인하세요.
